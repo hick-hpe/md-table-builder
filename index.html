@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>grid2md — Gerador de Tabelas Markdown</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>grid2md</h1>
+    <p>Edite a tabela abaixo e copie o código Markdown gerado em tempo real.</p>
+  </header>
+
+  <div class="toolbar">
+    <button onclick="addRow()">+ Linha</button>
+    <button onclick="addCol()">+ Coluna</button>
+    <button onclick="resetTable()">Limpar</button>
+  </div>
+
+  <div class="table-wrapper">
+    <table id="editor-table"></table>
+  </div>
+
+  <div class="output-section">
+    <div class="output-header">
+      <span>Código Markdown</span>
+      <button id="copy-btn" class="primary" onclick="copyMarkdown()">Copiar Markdown</button>
+    </div>
+    <textarea id="md-output" readonly></textarea>
+  </div>
+
+  <script src="assets/js/scripts.js"></script>
+
+</body>
+</html>
